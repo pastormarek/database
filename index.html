@@ -1,1 +1,27 @@
-<!DOCTYPE html><html lang="pl"><head><meta charset="utf-8"><meta name="robots" content="noindex"><title>Smaczki</title></head><body><p>Wyszukiwarka uruchamia się…</p></body></html>
+<!DOCTYPE html>
+<html lang="pl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<noscript><meta http-equiv="refresh" content="0; url=https://apartments-basename-mystery-zones.trycloudflare.com"></noscript>
+<title>Smaczki – wyszukiwarka</title>
+<style>body{font-family:Georgia,serif;max-width:32em;margin:3em auto;padding:0 1em;line-height:1.5;color:#222}</style>
+</head><body>
+<h1>Smaczki – wyszukiwarka</h1>
+<p id="stan">Łączę z wyszukiwarką…</p>
+<p>Jeśli nic się nie dzieje, kliknij: <a href="https://apartments-basename-mystery-zones.trycloudflare.com">otwórz wyszukiwarkę</a>.</p>
+<p><small>Adres zaktualizowany 10.12.2026 19:25. Zapisz w zakładkach tę stronę, nie adres, na który przekierowuje: ten się zmienia.</small></p>
+<script>
+(function () {
+  var cel = "https://apartments-basename-mystery-zones.trycloudflare.com";
+  var t = setTimeout(function () { niedostepna(); }, 10000);
+  function niedostepna() {
+    document.getElementById("stan").textContent =
+      "Wyszukiwarka jest chwilowo niedostępna (komputer z bazą jest wyłączony albo się uruchamia). Spróbuj za kilka minut.";
+  }
+  fetch(cel + "/zdrowie", {mode: "no-cors", cache: "no-store"})
+    .then(function () { clearTimeout(t); location.replace(cel); })
+    .catch(function () { clearTimeout(t); niedostepna(); });
+})();
+</script>
+</body></html>
